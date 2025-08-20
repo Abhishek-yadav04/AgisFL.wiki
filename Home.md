@@ -12,7 +12,7 @@ This wiki serves as the central knowledge base for AgisFL Enterprise, a cutting-
   * [**[Getting Started](https://github.com/Abhishek-yadav04/AgisFL/wiki/Getting-Started)**](https://github.com/Abhishek-yadav04/AgisFL/wiki/Getting-Started)
   * [**[API Reference](https://github.com/Abhishek-yadav04/AgisFL/wiki/API-Reference)**](https://github.com/Abhishek-yadav04/AgisFL/wiki/API-Reference)
   * [**[Deployment](https://github.com/Abhishek-yadav04/AgisFL/wiki/Deployment)**](https://github.com/Abhishek-yadav04/AgisFL/wiki/Deployment)
-  * [**[Contributing](https://www.google.com/search?q=%23contributing)**](https://www.google.com/search?q=%23contributing)
+  * [**[Contributing](https://github.com/Abhishek-yadav04/AgisFL/wiki/Contributing)**](https://github.com/Abhishek-yadav04/AgisFL/wiki/Contributing)
 
 -----
 
