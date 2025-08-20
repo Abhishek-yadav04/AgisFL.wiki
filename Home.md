@@ -7,7 +7,7 @@ This wiki serves as the central knowledge base for AgisFL Enterprise, a cutting-
 ## **On this page**
 
   * [**[Home](https://www.google.com/search?q=%23home)**](https://www.google.com/search?q=%23home)
-  * [**[Features](https://github.com/Abhishek-yadav04/AgisFL/wiki/Architecture)**](https://github.com/Abhishek-yadav04/AgisFL/wiki/Architecture)
+  * [**[Features](https://github.com/Abhishek-yadav04/AgisFL/wiki/Features)**](https://github.com/Abhishek-yadav04/AgisFL/wiki/Features)
   * [**[Architecture](https://github.com/Abhishek-yadav04/AgisFL/wiki/Architecture)**](https://github.com/Abhishek-yadav04/AgisFL/wiki/Architecture)
   * [**[Getting Started](https://github.com/Abhishek-yadav04/AgisFL/wiki/Getting-Started)**](https://github.com/Abhishek-yadav04/AgisFL/wiki/Getting-Started)
   * [**[API Reference](https://github.com/Abhishek-yadav04/AgisFL/wiki/API-Reference)**](https://github.com/Abhishek-yadav04/AgisFL/wiki/API-Reference)
