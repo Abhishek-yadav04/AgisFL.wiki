@@ -48,25 +48,3 @@ AgisFL Enterprise is designed to be deployed in a variety of environments, from 
 
 For production environments, it is recommended to use a robust database like PostgreSQL and configure the necessary environment variables for security and performance. Detailed instructions can be found in the [README.md](README.md) file.
 
------
-
-## **Contributing**
-
-We welcome contributions to AgisFL Enterprise\!
-
-### **Development Setup**
-
-1.  Fork the repository.
-2.  Create a feature branch.
-3.  Make your changes.
-4.  Run tests to ensure quality.
-5.  Submit a pull request.
-
-### **Code Standards**
-
-  * Follow PEP 8 for Python code.
-  * Use TypeScript for the frontend.
-  * Maintain a high level of test coverage.
-  * Document all public APIs.
-
-For more details on contributing, please see the "Contributing" section of the [README.md](README.md) file.
