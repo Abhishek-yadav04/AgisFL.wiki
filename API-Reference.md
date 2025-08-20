@@ -24,3 +24,5 @@ AgisFL Enterprise exposes a comprehensive set of RESTful API endpoints for inter
   * `GET /api/threats`: Provides real-time security threats and alerts.
 
 For a complete list of API endpoints and their specifications, please see the [API\_REFERENCE.md](https://www.google.com/search?q=backend/api/API_REFERENCE.md) document. Interactive documentation is also available at `http://127.0.0.1:8001/docs` when the application is running.
+-----
+
